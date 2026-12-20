@@ -1,61 +1,86 @@
-# Kanban Task Manager
+# 📋 Kanban Task Manager
 
-A responsive Kanban board web application built with **TypeScript**, **Tailwind CSS**, and **LocalStorage**. Inspired by the [Task Manager TS](https://task-manager-ts-lemon.vercel.app/) template.
+A clean, Trello-style **Kanban board** for organizing tasks across three stages, with everything saved right in your browser.
 
-## Features
+Built as part of my practice in the **Route Academy Full-Stack Diploma**.
 
-* **3-Column Kanban Workflow:** Organize tasks across **To Do**, **In Progress**, and **Completed** columns.
-* **Persistent State:** All tasks and card numbering are saved automatically in `localStorage`.
-* **Full Task Management:** Create, edit (via a shared modal), delete, and move tasks between columns with `Start`, `Complete`, and `To Do` actions.
-* **Priority & Status Badges:** Visual badges for `LOW`, `MEDIUM`, and `HIGH PRIORITY`, plus automatic `OVERDUE` and `DONE` indicators.
-* **Validation & Feedback:** Form validation for task title and due date, live description word counter, relative timestamps, and toast-style notifications.
-* **Responsive Design:** Adapts cleanly to mobile, tablet, and desktop screens with Tailwind CSS.
+🔗 **Live Demo:** https://task-manager-ts-lemon.vercel.app/
 
-## Tech Stack
+---
 
-* **TypeScript**
-* **Tailwind CSS**
-* **HTML5**
-* **Font Awesome**
-* **LocalStorage API**
+## 🎯 Features
 
-## Project Structure
+* 🗂️ **Three-stage workflow:** To Do, In Progress and Completed
+* ➕ Add, ✏️ edit and 🗑️ delete tasks from a modal form
+* 🔄 Move tasks forward, or send them back, with one click
+* 🚩 **Priority badges:** Low, Medium and High
+* 📅 **Due dates** with an ⚠️ overdue indicator
+* ⏱️ Relative timestamps like "Just now" and "5m ago"
+* ✅ **Form validation:** title length and no past due dates
+* 🔢 Live character counter for descriptions (500 max)
+* 🏷️ Auto-numbered tasks (#001, #002, ...)
+* 💾 **Persistent data** with `localStorage`, so tasks survive a refresh
+* 📱 **Responsive layout** from mobile to desktop
+* 🔔 Success notification when a task is added
 
-```text
-├── assets/
-│   └── vite-svgrepo.svg
-├── lib/
-│   └── js/
-│       └── index.js
-├── src/
-│   ├── css/
-│   │   ├── all.min.css
-│   │   ├── input.css
-│   │   └── output.css
-│   ├── ts/
-│   │   └── index.ts
-│   ├── webfonts/
-│   └── index.html
-├── package.json
-├── package-lock.json
-└── tsconfig.json
+---
+
+## 🛠️ Built With
+
+* 🟦 **TypeScript** for typed, safer logic
+* 🎨 **Tailwind CSS** for styling and responsive design
+* 🌐 **HTML5** for the page structure
+* ⭐ **Font Awesome** for icons
+
+---
+
+## ⚙️ How It Works
+
+1. Each column keeps its cards in its own container.
+2. Clicking **Start**, **Complete** or **To Do** removes the card from its current column and rebuilds it in the new one.
+3. Every change is saved to `localStorage`, and the board is restored when the page loads.
+4. Task numbers are re-sorted and renumbered after every change, so there are never gaps.
+
+---
+
+## 📁 Project Structure
+
+```
+📦 project
+ ┣ 📂 src
+ ┃ ┣ 📜 index.html      → Page structure and task modal
+ ┃ ┣ 📜 index.ts        → App logic (TypeScript)
+ ┃ ┗ 📂 css             → Tailwind output and Font Awesome
+ ┣ 📂 lib/js            → Compiled JavaScript
+ ┣ 📂 assets            → Icons and images
+ ┗ 📜 README.md
 ```
 
-## Getting Started
+---
 
-1. **Clone the repository:**
+## 🚀 Getting Started
 
+1. Clone the repository
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
    ```
-2. **Install dependencies (optional, only needed if rebuilding):**
-
+2. Install dependencies
    ```bash
    npm install
    ```
-3. **Run the app:** Open `src/index.html` in your browser (or use the VS Code **Live Server** extension).
+3. Compile the TypeScript
+   ```bash
+   npx tsc
+   ```
+4. Open `src/index.html` with a local server (such as VS Code **Live Server**)
 
-## Credits
+---
 
-* Design template inspiration: [Task Manager TS](https://task-manager-ts-lemon.vercel.app/)
+## 📚 What I Practiced
+
+* 🧩 Writing typed code with TypeScript
+* 🖱️ Handling events and manipulating the DOM
+* 🧪 Validating forms and showing clear error messages
+* 💾 Saving and restoring data with `localStorage`
+* 📐 Building responsive layouts with Tailwind CSS
+* ♻️ Creating reusable card templates
