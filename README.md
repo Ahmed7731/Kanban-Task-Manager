@@ -4,7 +4,9 @@ A clean, Trello-style **Kanban board** for organizing tasks across three stages,
 
 Built as part of my practice in the **Route Academy Full-Stack Diploma**.
 
-🔗 **Live Demo:** https://task-manager-ts-lemon.vercel.app/
+🔗 **Live Demo:** https://ahmed7731.github.io/Kanban-Task-Manager/
+
+🎨 **Template:** This project was built to match the design of this template website: https://task-manager-ts-lemon.vercel.app/
 
 ---
 
@@ -46,13 +48,15 @@ Built as part of my practice in the **Route Academy Full-Stack Diploma**.
 ## 📁 Project Structure
 
 ```
-📦 project
+📦 Kanban-Task-Manager
+ ┣ 📜 index.html          → Redirects to src/index.html (for GitHub Pages)
  ┣ 📂 src
- ┃ ┣ 📜 index.html      → Page structure and task modal
- ┃ ┣ 📜 index.ts        → App logic (TypeScript)
- ┃ ┗ 📂 css             → Tailwind output and Font Awesome
- ┣ 📂 lib/js            → Compiled JavaScript
- ┣ 📂 assets            → Icons and images
+ ┃ ┣ 📜 index.html        → Page structure and task modal
+ ┃ ┣ 📂 ts                → App logic (TypeScript)
+ ┃ ┣ 📂 css               → Tailwind input/output and Font Awesome
+ ┃ ┗ 📂 webfonts          → Font Awesome fonts
+ ┣ 📂 lib/js              → Compiled JavaScript
+ ┣ 📂 assets              → Icons and images
  ┗ 📜 README.md
 ```
 
@@ -62,7 +66,7 @@ Built as part of my practice in the **Route Academy Full-Stack Diploma**.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+   git clone https://github.com/Ahmed7731/Kanban-Task-Manager.git
    ```
 2. Install dependencies
    ```bash
@@ -70,9 +74,13 @@ Built as part of my practice in the **Route Academy Full-Stack Diploma**.
    ```
 3. Compile the TypeScript
    ```bash
-   npx tsc
+   npm run build
    ```
-4. Open `src/index.html` with a local server (such as VS Code **Live Server**)
+4. Build Tailwind CSS (keeps watching for changes)
+   ```bash
+   npm start
+   ```
+5. Open `src/index.html` with a local server (such as VS Code **Live Server**)
 
 ---
 
